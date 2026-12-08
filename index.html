@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Tiny Planet</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- 3D canvas is injected here -->
+    <div id="scene-container"></div>
+
+    <!-- Top HUD -->
+    <div id="hud">
+      <div class="hud-pill">
+        <span class="hud-label">Gems</span>
+        <span id="gem-count" class="hud-value">0</span>
+        <span class="hud-label">/</span>
+        <span id="gem-total" class="hud-value">0</span>
+      </div>
+      <div class="hud-pill" id="hint-pill">
+        <span class="hud-label">Move</span>
+        <span class="hud-value">WASD / Arrows &mdash; turn &amp; go</span>
+      </div>
+    </div>
+
+    <!-- Touch controls -->
+    <div id="touch-controls">
+      <button class="tc-btn" data-dir="up" aria-label="Move up">&#9650;</button>
+      <div class="tc-row">
+        <button class="tc-btn" data-dir="left" aria-label="Move left">&#9664;</button>
+        <button class="tc-btn" data-dir="down" aria-label="Move down">&#9660;</button>
+        <button class="tc-btn" data-dir="right" aria-label="Move right">&#9654;</button>
+      </div>
+    </div>
+
+    <!-- Start overlay -->
+    <div id="overlay">
+      <div id="overlay-card">
+        <h1>Tiny Planet</h1>
+        <p>Walk around your little planet and gather every hidden gem.</p>
+        <button id="play-btn">Play</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="three.min.js"></script>
+  <script src="world.js"></script>
+  <script src="player.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
